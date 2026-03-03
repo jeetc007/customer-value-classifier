@@ -153,6 +153,25 @@ This project demonstrates:
 - Model evaluation and selection
 - Feature engineering for classification problems
 
-## 👥 Team
+## � Deployment
+
+This app is deployed on Streamlit Community Cloud: **[Live Demo](https://your-app-name.streamlit.app)**
+
+### Local Development
+
+1. Clone the repository
+2. Create virtual environment: `python -m venv customer_value_env`
+3. Activate environment: `source customer_value_env/bin/activate` (Mac/Linux) or `customer_value_env\Scripts\activate` (Windows)
+4. Install dependencies: `pip install -r requirements.txt`
+5. Run the app: `streamlit run app.py`
+
+### Streamlit Community Cloud Deployment
+
+The app is automatically deployed from the main branch. The deployment includes:
+- **Requirements**: All dependencies specified in `requirements.txt`
+- **Data**: Online Retail II dataset in `data/` folder
+- **Configuration**: Streamlit config in `.streamlit/config.toml`
+
+## �👥 Team
 
 Data Science Team Project demonstrating practical ML application development and business intelligence.
